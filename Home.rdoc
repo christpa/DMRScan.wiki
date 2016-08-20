@@ -1,0 +1,1 @@
+DMRScan is an R-package corresponding to an publication by Page et.al (2016?) in BMC Bioinformatics. 
